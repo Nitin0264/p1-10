@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+<!-- left = #e5e5e5
+right = #fafafa
+button = #0d6efd -->
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+:root{
+    --brandcolor :#e5e5e5;
+    --formColor :  #fafafa ;
+    --formBotton : #0d6efd; 
+}
+ 
+   .main
+   {
+    margin:25px;
+
+   
+
+   }
+   .div1
+{
+width: 50%;
+height: 90vh;
+
+ position: relative;
+ border: none;
+}
+.img
+{  
+   
+    height: 100%;
+    width: 100%;
+    border: none;
+
+    color:var(--brandcolor)
+}
+input{
+    height: 40px;
+    width:50%;
+    margin: 20px 10px 10px 0 ;
+    padding: 0 0 0 10px;
+    
+    }
+    .check
+    {
+        height: 25px;
+        width: 80px;
+    }
+    .div2
+    {
+        margin: 0 0 0 30px;
+    }
+    .p{
+        margin: 20px 0 0 0; 
+align-items: center;
+  font-size:large;
+  
+    }
+</style>
+    </head>
+    <body>
+        <div class="main flex">
+            <div class="div1 flex">
+                <h1
+                    style="position: absolute;margin: 100px 0 0 100px ;font-size: 60px;">
+                    Welcome !
+                </h1><img src="bsb-framework.png" class="img">
+            </div>
+            <div style="margin: 50px 0 5px 80px; width: 50%; ">
+                <div class="div2">
+                    <h1>Registration</h1>
+                    <h3
+                        style=" color: rgba(0, 0, 0, 0.466) ; margin-bottom: 20px;">Enter
+                        Your details to register</h3>
+
+                    <label for>First Name
+                        <br>
+                        <input type="Text" placeholder="First Name">
+                        <br>
+                    </label>
+                    <label for>Last Name
+                        <br>
+                        <input type="Text" placeholder="Last Name">
+                    </label>
+                    <br>
+                    <label for>Email
+                        <br>
+                        <input type="email" placeholder="name@gmail.com">
+                    </label><br>
+                    <label for>Password
+                        <br>
+                        <input type="password"
+                            placeholder="Enter your password">
+                    </label>
+                </div>
+                <p class="p flex"><input type="checkbox" class="check"> i agree to
+                    the<span> <a
+                            href="https://www.iubenda.com/en/help/2859-terms-and-conditions-when-are-they-needed"
+                            alt="terms and conitions" style="
+  text-decoration: none;
+  ">, terms and conditions </span></p>
+                    <button style="margin:50px 0 10px 30px ;
+
+  padding: 20px 24% 20px 23%;
+  color: rgb(247, 247, 247);
+  background-color: blue;"> Sign up</button>
+                </div>
+
+            </div>
+        </body>
+    </html>

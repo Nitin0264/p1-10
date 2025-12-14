@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+       *{
+        margin: 0;
+       }
+
+
+       /* laptop */
+        .container{
+            background-color: antiquewhite;
+            height: 100vh;
+        }
+        .box{
+            background-color: orangered;
+            height: 500px;
+            width: 500px;
+        }
+        /* min-width 200px
+        width 200pxll
+        max-width 200px */
+
+        /* mobile */
+        @media (max-width:200px){
+             .box{
+            background-color: olive;
+            height: 100px;
+            width: 100px;
+        }
+        }
+
+        /* table */
+        @media (min-width:200px) and (max-width:500px){
+             .box{
+            background-color: brown;
+            height: 200px;
+            width: 200px;
+        }
+        }
+    </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="box"></div>
+        </div>
+    </body>
+</html>
