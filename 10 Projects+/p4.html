@@ -1,11 +1,149 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+        <style>
+header
+{
+    display: flex;
+    width: 100%;
+    background-color: black;
+    color: white;
+
+
+}
+.main-nav{
+    width: 100%;
+    display: flex;
+        justify-content: space-between;
+
+}
+.nav-list
+{
+    display: flex;
+    gap: 20px;
+    color: white;
+    padding: 0 10px;
+}
+section
+{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+    margin: 10px;
+}
+.imge
+{    
+    height: 150px;
+    width: 150px;
+}
+.img
+{ 
+    text-align: center;
+width: 45%;
+border: 1px solid rgba(0, 0, 0, 0.24);
+padding: 10px 0;
+}
+a
+{
+    color: rgb(255, 255, 255);
+}
+button
+{
+    background-color: green;
+}
+
+@media (max-width:440px)
+{
+section
+{
+    width: 100%;
+    gap: 10px;
+    margin: 10px;
+    display: block;
+    text-align: center;
+}
+.img{
+    text-align: center;
+    width: auto;
+    display: block;
+
+
+.img:hover{
+    border: solid 2px rgba(0, 0, 0, 0.548);
+    width: 95%;
+    height: 270px;
+
+}
+body
+{
+    text-align: center;
+}
+
+}
+
+
+</style>
+    </head>
+    <body>
+
+        <header>
+            <nav class="main-nav">
+                 <h3 style="padding: 0 10spx;">Our online Store</h3>
+                <ul class="nav-list">
+                    <li><a href="home">Home</a></li>
+                    <li><a href="about">About</a></li>
+                    <li class="diss"><a href="services">Services</a></li>
+                    <li class="diss"><a href="contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <section>
+            <div class="img">
+                <img
+                    src="https://5.imimg.com/data5/PY/ZB/QQ/SELLER-83695523/grocery-product-photography-service.jpg"
+                    alt="p1" class="imge">
+                <h4 style="margin: 0;
+                padding: 0;"> produnct 1</h4>
+                <p style="color: rgba(0, 0, 255, 0.788);">$11.99</p>
+                <button>Add to cart</button>
+            </div>
+            <div class="img">
+                <img
+                    src="https://5.imimg.com/data5/PY/ZB/QQ/SELLER-83695523/grocery-product-photography-service.jpg"
+                    alt="p1" class="imge">
+                <h4 style="margin: 0;
+                padding: 0;"> produnct 1</h4>
+                <p style="color: rgba(0, 0, 255, 0.788);">$11.99</p>
+                <button>Add to cart</button>
+            </div>  
+            </section>
+            <section>
+            <div class="img">
+                <img
+                    src="https://5.imimg.com/data5/PY/ZB/QQ/SELLER-83695523/grocery-product-photography-service.jpg"
+                    alt="p1" class="imge">
+                <h4 style="margin: 0;
+                padding: 0;"> produnct 1</h4>
+                <p style="color: rgba(0, 0, 255, 0.788);">$11.99</p>
+                <button>Add to cart</button>
+            </div>
+            <div class="img">
+                <img
+                    src="https://5.imimg.com/data5/PY/ZB/QQ/SELLER-83695523/grocery-product-photography-service.jpg"
+                    alt="p1" class="imge">
+                <h4 style="margin: 0;
+                padding: 0;"> produnct 1</h4>
+                <p style="color: rgba(0, 0, 255, 0.788);">$11.99</p>
+                <button>Add to cart</button>
+            </div>
+            </section>
+        <footer>
+            <h3 style="text-align: center;">© 2023 Our Online Store. All rights reserved.</h3>
+        </footer>
+    </body>
 </html>
