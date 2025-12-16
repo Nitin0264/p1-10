@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <style>
+
+        .form-group {
+            display: flex;
+            flex-direction: column; 
+            margin-bottom: 15px;    
+        }
+
+        label {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+              <h1><center>Feedack Form</center></h1>
+    <fieldset>
+        <legend>Feedback Form</legend>
+        <form>
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Name" name="name">
+            </div>
+
+            <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" placeholder="E-mail">
+            </div>
+
+            <div class="form-group">
+                <label>Services Used</label>
+                <div>
+                    <input type="checkbox" id="s1" name="services" value="s1"> <label for="s1">Service 1</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="s2" name="services" value="s2"> <label for="s2">Service 2</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="comments">Comments</label>
+                <textarea id="comments" rows="5"></textarea>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </fieldset>
+
+</body>
+</html>
